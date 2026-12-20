@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,35:312E81,70:6D28D9,100:06B6D4&height=210&section=header&text=Gomathi%20Munusamy&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Backend%20%7C%20FastAPI%20%7C%20AI%20%26%20RAG&descAlignY=61&descSize=17" width="100%" alt="Purple and blue technology-themed profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=Gomathi%20Munusamy&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Backend%20%7C%20FastAPI%20%7C%20AI%20%26%20RAG&descAlignY=60&descSize=16" width="100%" alt="Purple and blue technology-themed profile banner" />
 
   <p>
     <a href="https://github.com/gomathimunusamydev"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
