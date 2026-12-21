@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,55:450A0A,100:DC2626&height=200&section=header&text=M.%20Gomathi&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=AI%20APPLICATION%20DEVELOPER%20%7C%20GENERATIVE%20AI%20FRESHER&descAlignY=61&descSize=14" width="100%" alt="Black and deep red professional developer banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,55:171717,100:991B1B&height=200&section=header&text=M.%20Gomathi&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=AI%20APPLICATION%20DEVELOPER%20%7C%20GENERATIVE%20AI%20FRESHER&descAlignY=61&descSize=14" width="100%" alt="Black and deep red professional developer banner" />
 
   <img src="https://avatars.githubusercontent.com/u/335120513?v=4" width="112" height="112" alt="Gomathi's current GitHub profile photo" />
 
