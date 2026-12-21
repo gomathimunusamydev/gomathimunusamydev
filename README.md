@@ -1,19 +1,18 @@
-<!-- GitHub profile README | M. Gomathi -->
+<!-- M. Gomathi | Professional GitHub Portfolio -->
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,55:171717,100:991B1B&height=200&section=header&text=M.%20Gomathi&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=AI%20APPLICATION%20DEVELOPER%20%7C%20GENERATIVE%20AI%20FRESHER&descAlignY=61&descSize=14" width="100%" alt="Black and deep red professional developer banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,55:1F1F1F,100:991B1B&height=210&section=header&text=M.%20Gomathi&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20APPLICATION%20DEVELOPER%20%7C%20PYTHON%20%26%20BACKEND&descAlignY=62&descSize=14" width="100%" alt="Matte black and deep crimson developer banner" />
 
-  <img src="https://avatars.githubusercontent.com/u/335120513?v=4" width="112" height="112" alt="Gomathi's current GitHub profile photo" />
+  <img src="./assets/gomathi-profile.jpg" width="148" alt="M. Gomathi" />
 
   <h1>M. Gomathi</h1>
-  <h3>AI Application Developer | Generative AI Fresher</h3>
-  <p>Python • FastAPI • Generative AI • Retrieval-Augmented Generation</p>
+  <h3>AI Application Developer | Python & Backend Development | Generative AI</h3>
+  <p>Building practical applications with Python, APIs, and retrieval-augmented generation.</p>
 
   <p>
-    <a href="mailto:gomathimunusamydev@gmail.com">Email</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/gomathi-m-577ab6315/">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="https://github.com/gomathimunusamydev">GitHub</a>
+    <a href="https://github.com/gomathimunusamydev">GitHub</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/gomathi-m-577ab6315/">LinkedIn</a>
   </p>
 
 </div>
@@ -22,58 +21,63 @@
 
 ## About Me
 
-I am an aspiring **AI Application Developer** with a B.Sc. in Information Technology and a foundation in Python and backend development. I have hands-on project experience building a FastAPI-based Retrieval-Augmented Generation (RAG) application, along with web development and database-backed academic projects.
+I am an aspiring **AI Application Developer** with an academic background in Information Technology and hands-on project experience in Python development, backend APIs, web development, and Generative AI.
 
-I am interested in **Generative AI, Large Language Models, Prompt Engineering, RAG, and Python backend development**. I enjoy learning by building practical applications and am looking for an entry-level opportunity where I can contribute, learn from experienced engineers, and grow as a developer.
+I am interested in building practical AI-powered applications using **Python, FastAPI, Large Language Models, and Retrieval-Augmented Generation (RAG)**. My goal is to contribute to a professional engineering team, strengthen my software development skills, and help build reliable, useful applications.
 
 ## Technical Skills
 
-| Category | Skills |
+| Area | Technologies and concepts |
 |---|---|
-| Programming | Python, C (fundamentals) |
-| Generative AI | LLM fundamentals, Prompt Engineering, RAG, Ollama |
-| Backend & APIs | FastAPI, REST API development, Swagger UI |
-| Web Technologies | HTML, CSS, JavaScript, PHP (project use) |
-| Databases | SQL (fundamentals), MySQL (project use) |
-| Developer Tools | Git, GitHub, VS Code, Jupyter Notebook |
+| Programming | Python, C fundamentals |
+| Backend development | FastAPI, REST APIs, Swagger UI |
+| Artificial intelligence | Generative AI, LLM fundamentals, Prompt Engineering, RAG, Ollama |
+| Web development | HTML, CSS, JavaScript, PHP |
+| Databases | SQL, MySQL |
+| Developer tools | Git, GitHub, Visual Studio Code, Jupyter Notebook |
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,html,css,js,php,mysql,git,github,vscode&theme=dark" alt="Python, FastAPI, HTML, CSS, JavaScript, PHP, MySQL, Git, GitHub and VS Code" />
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,html,css,js,php,mysql,git,github,vscode&theme=dark" alt="Python, FastAPI, HTML, CSS, JavaScript, PHP, MySQL, Git, GitHub and Visual Studio Code" />
 </p>
 
-## Projects
+*Skills reflect academic, learning, and project experience; proficiency varies by technology.*
 
-### 1. FastAPI-Based RAG Application
+## Featured Projects
 
-[**View repository: rag-fastapi-project**](https://github.com/gomathimunusamydev/rag-fastapi-project)
+### 01 — FastAPI-Based RAG Application
 
-A Python and FastAPI application that allows users to upload PDF documents and ask questions about their content.
+[**View repository: rag-fastapi-project →**](https://github.com/gomathimunusamydev/rag-fastapi-project)
 
-- Implemented PDF text extraction and chunking to prepare document content for question answering.
-- Built REST API endpoints for document upload and question answering.
-- Explored semantic embeddings, FAISS-based vector retrieval, and local LLM response generation in the implementation.
-- Tested API endpoints using Swagger UI.
+A document question-answering API that accepts PDF uploads, extracts and chunks text, retrieves relevant passages, and generates responses using a locally served language model.
 
-**Technologies:** Python · FastAPI · REST APIs · PyPDF · Sentence Transformers · FAISS · Ollama · Llama 3.2 · Swagger UI
+**Architecture:** PDF upload → PyPDF extraction → text chunking → Sentence Transformers embeddings → FAISS retrieval → Ollama / Llama 3.2 response generation.
 
-### 2. VeggieMart — Online Vegetable Shopping Website
+**Technology:** Python · FastAPI · PyPDF · Sentence Transformers · FAISS · Ollama · Llama 3.2
 
-Designed and developed the homepage, shopping cart, and user profile interfaces for an online vegetable shopping website. Built an interactive front end using HTML, CSS, and JavaScript.
+**Current implementation notes:** The vector store is in memory. The project README documents local setup, API endpoints, implementation limitations, and recommended next engineering improvements.
 
-**Technologies:** HTML · CSS · JavaScript
+### 02 — VeggieMart | Online Vegetable Shopping Website
 
-### 3. Book Store Management System
+An online vegetable shopping website featuring homepage, shopping cart, and user profile interfaces.
 
-Developed a basic book management application with MySQL database integration and core functionality for managing book-related information.
+**Technology:** HTML · CSS · JavaScript
 
-**Technologies:** PHP · MySQL
+*Repository link not yet verified in the connected GitHub account.*
+
+### 03 — Book Store Management System
+
+A book management application with database integration.
+
+**Technology:** PHP · MySQL
+
+*Repository link not yet verified in the connected GitHub account.*
 
 ## Internship Experience
 
-**Web Development Intern** — Adviyo Technology  
-Hosur / Bangalore · 2025
+**Web Development Intern**  
+**Adviyo Technology** · 2025
 
-- Gained practical exposure to web development.
+Industry internship experience in web development.
 
 ## Education
 
@@ -85,19 +89,28 @@ Sri Vidya Mandir Arts and Science College · 2023–2026
 
 ## Certification
 
-**Generative AI Course Certification**  
+**Generative AI**  
 Besant Academy, Chennai · 2026
-
-## Core Strengths
-
-Communication · Problem-solving · Teamwork · Self-motivation · Adaptability · Quick learning
 
 ## GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gomathimunusamydev&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=EF4444&icon_color=DC2626&text_color=F3F4F6" height="165" alt="GitHub profile statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gomathimunusamydev&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=EF4444&text_color=F3F4F6" height="165" alt="Languages detected in public repositories" />
+
+  <img src="https://github-readme-stats.vercel.app/api?username=gomathimunusamydev&show_icons=true&hide_border=true&bg_color=111111&title_color=F87171&icon_color=DC2626&text_color=D1D5DB" height="165" alt="GitHub public profile statistics" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gomathimunusamydev&layout=compact&hide_border=true&bg_color=111111&title_color=F87171&text_color=D1D5DB" height="165" alt="Programming languages detected in public repositories" />
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gomathimunusamydev&bg_color=111111&color=D1D5DB&line=991B1B&point=F87171&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+
 </div>
+
+*Statistics and language breakdowns are generated from public GitHub activity by third-party services and may be delayed or unavailable.*
+
+## Contact
+
+- **GitHub:** [github.com/gomathimunusamydev](https://github.com/gomathimunusamydev)
+- **LinkedIn:** [linkedin.com/in/gomathi-m-577ab6315](https://www.linkedin.com/in/gomathi-m-577ab6315/)
+- **Email:** Add a preferred public contact email here.
 
 ---
 
