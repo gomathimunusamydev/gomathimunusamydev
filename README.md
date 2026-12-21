@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,55:1F1F1F,100:991B1B&height=210&section=header&text=M.%20Gomathi&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20APPLICATION%20DEVELOPER%20%7C%20PYTHON%20%26%20BACKEND&descAlignY=62&descSize=14" width="100%" alt="Matte black and deep crimson developer banner" />
+  <img src="./assets/developer-banner.svg" width="100%" alt="M. Gomathi — AI Application Developer, Python, backend development and Generative AI" />
 
   <img src="./assets/gomathi-profile.jpg" width="148" alt="M. Gomathi" />
 

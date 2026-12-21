@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">M. Gomathi — AI Application Developer</title>
+<desc id="desc">Matte black and charcoal banner with deep crimson accents.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111111"/><stop offset=".68" stop-color="#1F1F1F"/><stop offset="1" stop-color="#3B1015"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#991B1B"/><stop offset="1" stop-color="#D1D5DB"/></linearGradient>
+</defs>
+<rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+<path d="M0 220 C260 180 360 270 620 220 S1000 160 1200 205 L1200 260 L0 260Z" fill="#991B1B" opacity=".16"/>
+<path d="M880 0 L1200 0 L1200 260 L1060 260Z" fill="#991B1B" opacity=".16"/>
+<rect x="72" y="62" width="7" height="132" rx="3.5" fill="#991B1B"/>
+<text x="108" y="126" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">M. Gomathi</text>
+<text x="111" y="169" fill="#D1D5DB" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="2">AI APPLICATION DEVELOPER</text>
+<text x="111" y="205" fill="#F3F4F6" font-family="Arial, Helvetica, sans-serif" font-size="17">PYTHON  •  BACKEND DEVELOPMENT  •  GENERATIVE AI</text>
+<path d="M1030 75h88M1030 91h58M1030 107h72" stroke="url(#red)" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+</svg>
