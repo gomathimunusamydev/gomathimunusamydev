@@ -1,87 +1,84 @@
-<!-- Recruiter-focused GitHub Profile README -->
+<!-- GitHub profile README | Gomathi Munusamy -->
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=Gomathi%20Munusamy&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Backend%20%7C%20FastAPI%20%7C%20AI%20%26%20RAG&descAlignY=60&descSize=16" width="100%" alt="Purple and blue technology-themed profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,55:173B5E,100:2563EB&height=190&section=header&text=Gomathi%20Munusamy&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Python%20%7C%20Backend%20Engineering%20%7C%20Applied%20AI&descAlignY=60&descSize=16" width="100%" alt="Navy and blue developer portfolio banner" />
+
+  <img src="https://avatars.githubusercontent.com/u/335120513?v=4" width="112" height="112" alt="GitHub profile photo for Gomathi Munusamy" />
+
+  <h1>Gomathi Munusamy</h1>
+  <h3>Python Developer | Backend & AI Application Development</h3>
+  <p>Developing API-driven applications and exploring practical, document-grounded AI systems.</p>
 
   <p>
-    <a href="https://github.com/gomathimunusamydev"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-    <a href="https://github.com/gomathimunusamydev/rag-fastapi-project"><img src="https://img.shields.io/badge/Featured%20Project-RAG%20FastAPI-6D28D9?style=for-the-badge&logo=fastapi&logoColor=white" alt="Featured RAG FastAPI project" /></a>
+    <a href="https://github.com/gomathimunusamydev">GitHub</a> &nbsp;·&nbsp;
+    <a href="https://github.com/gomathimunusamydev?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+    <a href="https://github.com/gomathimunusamydev/rag-fastapi-project">Featured project</a>
   </p>
 
-  <h3>Building practical backend applications and exploring AI-powered solutions.</h3>
-  <p>Python • FastAPI • Retrieval-Augmented Generation • Ollama</p>
-
 </div>
 
 ---
 
-## 👩‍💻 About
+## Profile
 
-I'm **Gomathi Munusamy**, a developer focused on Python backend development and hands-on AI application projects.
+I’m a Python-focused developer building backend services and applied AI projects. My current work includes a document question-answering application that combines a FastAPI interface, PDF text extraction, semantic embeddings, vector retrieval, and a locally served language model.
 
-- Develop backend APIs using **Python** and **FastAPI**.
-- Explore **Retrieval-Augmented Generation (RAG)** and document-based question answering.
-- Work with locally running language models using **Ollama**.
-- Build practical projects and strengthen my software development skills.
+I’m interested in backend engineering, API design, retrieval-augmented generation, and building software that is understandable, testable, and useful. I’m continuing to deepen my engineering practice through hands-on projects.
 
-## 🛠️ Technical Skills
+## Technical toolkit
 
-| Area | Tools & Technologies |
+The technologies below are reflected in the code and dependency files in my public project repositories.
+
+| Area | Technologies |
 |---|---|
-| Programming | Python |
-| Backend & APIs | FastAPI, REST API |
-| AI Application Development | RAG, Ollama, Llama 3.2 |
-| Development Tools | Git, GitHub, VS Code |
+| Language | Python |
+| Backend & API | FastAPI, REST endpoints, Pydantic, Uvicorn |
+| Document processing | PyPDF |
+| Embeddings & retrieval | Sentence Transformers, FAISS |
+| Local AI runtime | Ollama, Llama 3.2 |
+| Testing & HTTP | pytest, HTTPX, requests (used in application code) |
+| Developer workflow | Git, GitHub, VS Code |
 
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=python,fastapi,git,github,vscode&theme=dark" alt="Python, FastAPI, Git, GitHub and VS Code" />
-
-  <br/>
-
-  ![Ollama](https://img.shields.io/badge/Ollama-18181B?style=for-the-badge&logo=ollama&logoColor=white)
-  ![RAG](https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge)
-  ![Llama 3.2](https://img.shields.io/badge/Llama%203.2-0891B2?style=for-the-badge)
-
-</div>
-
-## 🚀 Featured Project
-
-### 📄 [RAG FastAPI Project](https://github.com/gomathimunusamydev/rag-fastapi-project)
-
-A document-based question-answering application built with FastAPI and a locally run Llama 3.2 model through Ollama.
-
-**What it demonstrates**
-- PDF upload through the `/upload` endpoint.
-- Asking questions about the uploaded document through `/ask`.
-- Local language-model integration using Ollama and Llama 3.2.
-- API exploration through FastAPI Swagger documentation.
-- Application health check through `/health`.
-
-**Tech:** Python · FastAPI · Ollama · Llama 3.2
-
-<p>
-  <a href="https://github.com/gomathimunusamydev/rag-fastapi-project"><img src="https://img.shields.io/badge/Explore%20Repository-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Explore RAG FastAPI repository" /></a>
-  <a href="https://github.com/gomathimunusamydev/rag-fastapi-project#readme"><img src="https://img.shields.io/badge/Setup%20%26%20Documentation-0891B2?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Project setup and documentation" /></a>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,git,github,vscode&theme=dark" alt="Python, FastAPI, Git, GitHub and Visual Studio Code" />
 </p>
 
-## 📈 GitHub Activity
+## Featured work
+
+### RAG FastAPI Project
+
+[**gomathimunusamydev/rag-fastapi-project**](https://github.com/gomathimunusamydev/rag-fastapi-project)
+
+A document-based question-answering API. The application accepts PDF uploads, extracts and chunks text, creates sentence embeddings, stores vectors in FAISS, retrieves relevant passages for a question, and sends the retrieved context to a local Llama 3.2 model through Ollama.
+
+**Engineering concepts demonstrated**
+- FastAPI endpoints for document upload, question answering, and health checks.
+- PDF text extraction and overlapping text chunking.
+- Semantic embeddings with Sentence Transformers.
+- Similarity retrieval using a FAISS-backed vector store.
+- Context-grounded answer generation through a local Ollama endpoint.
+
+**Stack:** Python · FastAPI · PyPDF · Sentence Transformers · FAISS · Ollama · Llama 3.2
+
+[Explore the repository and setup instructions](https://github.com/gomathimunusamydev/rag-fastapi-project)
+
+## Current focus
+
+- Strengthening Python backend engineering and API design.
+- Building a clearer understanding of retrieval and embedding pipelines.
+- Improving project documentation, test coverage, and maintainability.
+- Developing practical AI features with locally hosted language models.
+
+## GitHub activity
 
 <div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=gomathimunusamydev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=E5E7EB" height="165" alt="GitHub profile statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gomathimunusamydev&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" height="165" alt="Most used programming languages" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=gomathimunusamydev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=93C5FD&text_color=E5E7EB" height="165" alt="GitHub contribution and repository statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gomathimunusamydev&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=E5E7EB" height="165" alt="Languages detected in public repositories" />
 </div>
-
-## 🤝 Let's Connect
-
-- **GitHub:** [@gomathimunusamydev](https://github.com/gomathimunusamydev)
-- **Featured work:** [RAG FastAPI Project](https://github.com/gomathimunusamydev/rag-fastapi-project)
 
 ---
 
 <div align="center">
-  <sub>Thanks for visiting. I'm always learning, building, and improving.</sub>
+  <sub>Open to connecting with developers and teams working on Python, backend systems, and applied AI.</sub>
 </div>
